@@ -1,0 +1,15 @@
+# Ignore compiled binaries and object files
+*.exe
+*.o
+*.out
+
+# Ignore IDE/workspace files
+.vscode/
+
+# Ignore build directories
+build/
+bin/
+
+# OS files
+Thumbs.db
+.DS_Store
